@@ -1,0 +1,48 @@
+name: ShowPPG
+version: '1.0.0'
+main: com.artin.showppg.ShowPPG
+api-version: '1.21'
+author: Artin
+softdepend: [Vault]
+description: پلاگین مدیریتی ساده برای مدیریت سرور
+
+commands:
+  showppg:
+    description: دستور اصلی پلاگین ShowPPG
+    usage: |
+      /showppg stop
+      /showppg kick <نام بازیکن>
+      /showppg ban <نام بازیکن>
+      /showppg unban <نام بازیکن>
+      /showppg did
+      /showppg op <نام بازیکن> <true|false>
+      /showppg info
+      /showppg playtime <نام بازیکن>
+      /showppg backup
+      /showppg tp <نام۱> <نام۲>
+      /showppg mute <نام بازیکن> <ثانیه>
+      /showppg freeze <نام بازیکن>
+      /showppg kit
+      /showppg javastop
+      /showppg broadcast <متن>
+      /showppg vanish
+      /showppg tell <نام بازیکن> <پیام>
+      /showppg nick <نام مستعار>
+      /showppg clearinv <نام بازیکن>
+      /showppg ctal <نام رنک> <true|false>
+      /showppg logs [تعداد]
+      /showppg blacklist <add|remove|list> [نام]
+      /showppg rules [add <متن>|clear]
+      /showppg spawn <set|tp>
+      /showppg tps
+      /showppg ping <نام بازیکن>
+      /showppg firework <نام بازیکن>
+      /showppg report <نام بازیکن> <دلیل>
+      /showppg reports [تعداد]
+      /showppg entitycount
+      /showppg help
+
+permissions:
+  showppg.use:
+    description: دسترسی برای استفاده از دستورات ShowPPG
+    default: true
